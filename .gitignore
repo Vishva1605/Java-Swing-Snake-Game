@@ -1,0 +1,39 @@
+# Compiled Java & Archives
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# Build / Output directories
+out/
+bin/
+build/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / VS Code / NetBeans
+.classpath
+.project
+.settings/
+.vscode/
+nbproject/
+
+# Logs & Environment
+*.log
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
